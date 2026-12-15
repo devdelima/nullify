@@ -1,6 +1,6 @@
-package com.devdelima.core.domain;
+package com.devdelima.nullify.core.domain;
 
-import com.devdelima.core.exception.InvalidPlayerException;
+import com.devdelima.nullify.core.exception.InvalidPlayerException;
 
 public class Player {
     private final String name;

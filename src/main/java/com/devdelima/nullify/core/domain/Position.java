@@ -1,4 +1,4 @@
-package com.devdelima.core.domain;
+package com.devdelima.nullify.core.domain;
 
 public enum Position {
     GOALKEEPER,
