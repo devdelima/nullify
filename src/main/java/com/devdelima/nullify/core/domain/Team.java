@@ -37,8 +37,8 @@ public class Team {
         }
 
         this.name = name;
-        this.squad = squad;
-        this.startingLineup = startingLineup;
+        this.squad = List.copyOf(squad);
+        this.startingLineup = Map.copyOf(startingLineup);
     }
 
     public String getName() {
@@ -46,10 +46,10 @@ public class Team {
     }
 
     public List<Player> getSquad() {
-        return List.copyOf(squad);
+        return squad;
     }
 
     public Map<Player, Role> getStartingLineup() {
-        return Map.copyOf(startingLineup);
+        return startingLineup;
     }
 }
