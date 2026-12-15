@@ -28,7 +28,7 @@ public enum PitchZone {
     }
 
     public PitchZone mirrored(){
-        return of(third.mirrored(), channel.mirrored())
+        return of(third.mirrored(), channel.mirrored());
     }
 
     public static PitchZone of(Third third, Channel channel){
