@@ -40,4 +40,16 @@ public class Team {
         this.squad = squad;
         this.startingLineup = startingLineup;
     }
+
+    public String getName() {
+        return name;
+    }
+
+    public List<Player> getSquad() {
+        return List.copyOf(squad);
+    }
+
+    public Map<Player, Role> getStartingLineup() {
+        return Map.copyOf(startingLineup);
+    }
 }
